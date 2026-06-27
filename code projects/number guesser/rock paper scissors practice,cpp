@@ -1,0 +1,51 @@
+#include <iostream>
+#include <cstdlib>
+#include <ctime>
+
+int main () {
+
+    srand(time(0));
+    int computer = rand() % 3 + 1;
+    int Player = 0;
+
+    std::cout << "Enter 1 for Rock, 2 for Paper, 3 for Scissors: ";
+    std::cin >> Player;
+
+    if (Player == computer) 
+    {
+        std::cout << "Its a Tie\n";
+    }
+//player win condition
+    else if (Player == 1 && computer == 3)
+    {
+        std::cout << "YOU WIN!!\n";
+    }
+
+    else if (Player == 3 && computer == 2)
+    {
+        std::cout << "YOU WIN!!\n";
+    }
+
+    else if (Player == 2 && computer == 1)
+    {
+        std::cout << "YOU WIN!!\n";
+    }
+ //computer win condition
+
+    if (computer == 1 && Player == 3)
+    {
+        std::cout << "YOU LOSE\n";
+    }
+
+    else if (computer == 3 && Player == 2)
+    {
+        std::cout << "YOU LOSE\n";
+    }
+
+    else if (computer == 2 && Player == 1)
+    {
+        std::cout << "YOU LOSE\n";
+    }
+
+    return 0;
+}
